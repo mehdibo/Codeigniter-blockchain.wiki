@@ -21,7 +21,7 @@ Open a terminal (commands in windows), the commands here are for Linux but you c
 
 3. Install the library: `composer require mehdibo/codeigniter-blockchain`
 
-4. Copy the content of [`config/blockchain.php`](/config/blockchain.php) to your `application/config/blockchain.php`
+4. Copy the content of `config/blockchain.php` to your `application/config/blockchain.php`
 
 5. Go to `application/config/config.php` and set `composer_autoload` to `TRUE`
 
