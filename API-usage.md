@@ -1,4 +1,4 @@
-First make sure you read [Getting started](https://github.com/mehdibo/Codeigniter-blockchain/wiki/Getting-started).
+First, make sure you read [Getting started](https://github.com/mehdibo/Codeigniter-blockchain/wiki/Getting-started).
 All the methods below will return the decoded JSON response from the server.
 
 ## Contents
@@ -14,7 +14,7 @@ All the methods below will return the decoded JSON response from the server.
 ## Loading library
 You can load the library like this:
 ```php
-$this->load->library('recaptcha', $config);
+$this->load->library('blockchain' , $config)
 ```
 Or if you installed it using Composer:
 ```php
