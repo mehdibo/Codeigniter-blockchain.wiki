@@ -14,7 +14,7 @@ All the methods below will return the decoded JSON response from the server.
 ## Loading library
 You can load the library like this:
 ```php
-$this->load->library('blockchain' , $config)
+$this->load->library('blockchain', $config)
 ```
 Or if you installed it using Composer:
 ```php
